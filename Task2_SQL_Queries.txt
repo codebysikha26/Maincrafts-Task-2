@@ -1,0 +1,123 @@
+
+-- ============================================
+-- MAINCRAFTS TECHNOLOGY
+-- DATA ANALYTICS & BUSINESS INTELLIGENCE
+-- TASK 2 - SQL ANALYSIS
+-- ============================================
+
+-- 1. INNER JOIN: Orders and Customers
+
+SELECT
+    o.Order_ID,
+    o.Order_Date,
+    c.Customer_Name,
+    c.Region,
+    o.Product_Category,
+    o.Sales,
+    o.Profit
+FROM Orders_Clean o
+INNER JOIN Customers_Clean c
+ON o.Customer_ID = c.Customer_ID
+LIMIT 20;
+
+
+-- 2. TOTAL SALES BY REGION
+
+SELECT
+    c.Region,
+    ROUND(SUM(o.Sales), 2) AS Total_Sales
+FROM Orders_Clean o
+INNER JOIN Customers_Clean c
+ON o.Customer_ID = c.Customer_ID
+GROUP BY c.Region
+ORDER BY Total_Sales DESC;
+
+
+-- 3. PROFIT MARGIN BY CATEGORY
+
+SELECT
+    Product_Category,
+    ROUND(SUM(Profit), 2) AS Total_Profit,
+    ROUND(SUM(Sales), 2) AS Total_Sales,
+    ROUND(
+        SUM(Profit) * 100.0 /
+        NULLIF(SUM(Sales), 0), 2
+    ) AS Profit_Margin
+FROM Orders_Clean
+GROUP BY Product_Category
+ORDER BY Profit_Margin DESC;
+
+
+-- 4. MONTHLY SALES TREND
+
+SELECT
+    strftime('%Y-%m',
+        CASE
+            WHEN CAST(Order_Date AS INTEGER)
+                 BETWEEN 30000 AND 60000
+            THEN date('1899-12-30', '+' ||
+                 CAST(Order_Date AS INTEGER) || ' days')
+            ELSE date(Order_Date)
+        END
+    ) AS Month,
+    ROUND(SUM(Sales), 2) AS Monthly_Sales
+FROM Orders_Clean
+GROUP BY Month
+ORDER BY Month;
+
+
+-- 5. TOP 5 CUSTOMERS BY REVENUE
+
+SELECT
+    c.Customer_Name,
+    ROUND(SUM(o.Sales), 2) AS Total_Revenue
+FROM Orders_Clean o
+INNER JOIN Customers_Clean c
+ON o.Customer_ID = c.Customer_ID
+GROUP BY c.Customer_ID, c.Customer_Name
+ORDER BY Total_Revenue DESC
+LIMIT 5;
+
+
+-- 6. CUSTOMER SEGMENT PERFORMANCE
+
+SELECT
+    c.Segment,
+    ROUND(SUM(o.Sales), 2) AS Total_Sales,
+    ROUND(SUM(o.Profit), 2) AS Total_Profit,
+    ROUND(
+        SUM(o.Profit) * 100.0 /
+        NULLIF(SUM(o.Sales), 0), 2
+    ) AS Profit_Margin
+FROM Orders_Clean o
+INNER JOIN Customers_Clean c
+ON o.Customer_ID = c.Customer_ID
+GROUP BY c.Segment
+ORDER BY Total_Sales DESC;
+
+
+-- 7. DISCOUNT AND PROFITABILITY ANALYSIS
+
+SELECT
+    Discount,
+    COUNT(*) AS Order_Lines,
+    ROUND(SUM(Sales), 2) AS Total_Sales,
+    ROUND(SUM(Profit), 2) AS Total_Profit,
+    ROUND(AVG(Profit), 2) AS Average_Profit
+FROM Orders_Clean
+GROUP BY Discount
+ORDER BY Discount;
+
+
+-- 8. OVERALL BUSINESS KPIs
+
+SELECT
+    ROUND(SUM(Sales), 2) AS Total_Sales,
+    ROUND(SUM(Profit), 2) AS Total_Profit,
+    ROUND(
+        SUM(Profit) * 100.0 /
+        NULLIF(SUM(Sales), 0), 2
+    ) AS Profit_Margin,
+    COUNT(DISTINCT Customer_ID) AS Total_Customers,
+    COUNT(DISTINCT Order_ID) AS Total_Orders
+FROM Orders_Clean;

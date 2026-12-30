@@ -1,0 +1,805 @@
+Customer_ID, Customer_Name,Region, Segment
+DP-13000,Darren Powers,Central,Consumer
+PO-19195,Phillina Ober,Central,Home Office
+MB-18085,Mick Brown,East,Consumer
+ME-17320,Maria Etezadi,South,Home Office
+JO-15145,Jack O'Briant,South,Corporate
+LS-17230,Lycoris Saunders,West,Consumer
+VS-21820,Vivek Sundaresam,Central,Consumer
+MS-17830,Melanie Seite,Central,Consumer
+AJ-10780,Anthony Jacobs,South,Corporate
+SV-20365,Seth Vernon,East,Consumer
+BD-11605,Brian Dahlen,West,Consumer
+ND-18370,Natalie DeCherney,South,Consumer
+MM-17920,Michael Moore,East,Consumer
+CS-12250,Chris Selesnick,South,Corporate
+BS-11590,Brendan Sweed,East,Corporate
+EH-13990,Erica Hackney,South,Consumer
+DL-13315,Delfina Latchford,East,Consumer
+DW-13195,David Wiener,West,Corporate
+TS-21340,Toby Swindell,West,Consumer
+HL-15040,Hunter Lopez,South,Consumer
+XP-21865,Xylona Preis,Central,Consumer
+MV-17485,Mark Van Huff,West,Consumer
+MM-18280,Muhammed MacIntyre,South,Corporate
+TB-21400,Tom Boeckenhauer,South,Consumer
+JW-15220,Jane Waco,East,Corporate
+SG-20605,Speros Goranitis,Central,Consumer
+IM-15055,Ionia McGrath,West,Consumer
+CA-11965,Carol Adams,Central,Corporate
+SD-20485,Shirley Daniels,South,Home Office
+EJ-13720,Ed Jacobs,West,Consumer
+JC-15340,Jasper Cacioppo,East,Consumer
+MV-18190,Mike Vittorini,Central,Consumer
+LC-17050,Liz Carlisle,West,Consumer
+BD-11500,Bradley Drucker,Central,Consumer
+EB-13930,Eric Barreto,South,Consumer
+CD-12790,Cynthia Delaney,West,Home Office
+MH-17440,Mark Haberlin,West,Corporate
+DB-13270,Deborah Brumfield,West,Home Office
+ND-18460,Neil Ducich,South,Corporate
+CK-12760,Cyma Kinney,East,Corporate
+NM-18445,Nathan Mautz,West,Home Office
+GA-14725,Guy Armstrong,Central,Consumer
+NF-18385,Natalie Fritzler,South,Consumer
+SC-20095,Sanjit Chand,West,Consumer
+ML-17395,Marina Lichtenstein,West,Corporate
+ST-20530,Shui Tom,Central,Consumer
+BF-11020,Barry Französisch,West,Corporate
+MN-17935,Michael Nguyen,Central,Consumer
+TB-21595,Troy Blackwell,Central,Consumer
+AB-10015,Aaron Bergman,Central,Consumer
+LC-16930,Linda Cazamias,Central,Corporate
+SR-20740,Steven Roelle,West,Home Office
+TM-21010,Tamara Manning,Central,Consumer
+SA-20830,Sue Ann Reed,West,Consumer
+MG-17875,Michael Grace,Central,Home Office
+JH-15430,Jennifer Halladay,West,Consumer
+JS-16030,Joy Smith,East,Consumer
+VF-21715,Vicky Freymann,Central,Home Office
+SC-20380,Shahid Collister,Central,Consumer
+DB-13060,Dave Brooks,West,Consumer
+GW-14605,Giulietta Weimer,Central,Consumer
+HR-14770,Hallie Redmond,East,Home Office
+KN-16705,Kristina Nunn,East,Home Office
+NH-18610,Nicole Hansen,East,Corporate
+JS-15595,Jill Stevenson,East,Corporate
+EJ-14155,Eva Jacobs,West,Consumer
+SC-20020,Sam Craven,Central,Consumer
+AJ-10945,Ashley Jarboe,South,Consumer
+AP-10720,Anne Pryor,East,Home Office
+CL-12565,Clay Ludtke,South,Consumer
+AB-10150,Aimee Bixby,East,Consumer
+CM-12715,Craig Molinari,West,Corporate
+NP-18685,Nora Pelletier,West,Home Office
+KT-16480,Kean Thornton,West,Consumer
+SW-20275,Scott Williamson,Central,Consumer
+CK-12205,Chloris Kastensmidt,East,Consumer
+FM-14215,Filia McAdams,South,Corporate
+RB-19435,Richard Bierner,West,Consumer
+KA-16525,Kelly Andreada,East,Consumer
+NF-18595,Nicole Fjeld,West,Home Office
+CK-12325,Christine Kargatis,South,Home Office
+DK-13225,Dean Katz,West,Corporate
+JF-15295,Jason Fortune-,West,Consumer
+NF-18475,Neil Französisch,South,Home Office
+RB-19465,Rick Bensley,Central,Home Office
+AS-10240,Alan Shonely,South,Consumer
+CP-12340,Christine Phan,East,Corporate
+BN-11515,Bradley Nguyen,Central,Consumer
+AZ-10750,Annie Zypern,Central,Consumer
+QJ-19255,Quincy Jones,East,Corporate
+EK-13795,Eileen Kiefer,West,Home Office
+SM-20320,Sean Miller,South,Home Office
+SC-20050,Sample Company A,West,Home Office
+MC-17605,Matt Connell,South,Corporate
+GM-14440,Gary McGarr,South,Consumer
+KH-16690,Kristen Hastings,South,Corporate
+CB-12025,Cassandra Brandow,East,Consumer
+TS-21205,Thomas Seio,South,Corporate
+BF-11275,Beth Fritzler,West,Corporate
+VM-21835,Vivian Mathis,Central,Consumer
+CC-12685,Craig Carroll,South,Consumer
+BG-11740,Bruce Geld,South,Consumer
+PO-18865,Patrick O'Donnell,West,Consumer
+MS-17710,Maurice Satty,West,Consumer
+CD-11920,Carlos Daly,East,Consumer
+CA-12265,Christina Anderson,West,Consumer
+DK-12835,Damala Kotsonis,West,Corporate
+CS-12505,Cindy Stewart,West,Consumer
+JD-15895,Jonathan Doherty,West,Corporate
+MP-18175,Mike Pelletier,East,Home Office
+CV-12295,Christina VanderZanden,Central,Consumer
+DR-12940,Daniel Raglin,West,Home Office
+MG-18145,Mike Gockenbach,Central,Consumer
+MP-17470,Mark Packer,Central,Home Office
+SG-20890,Susan Gilcrest,East,Corporate
+KM-16720,Kunst Miller,East,Consumer
+Dl-13600,Dorris liebe,West,Corporate
+NC-18340,Nat Carroll,Central,Consumer
+TG-21640,Trudy Glocke,South,Consumer
+AA-10315,Alex Avila,West,Consumer
+KB-16240,Karen Bern,South,Corporate
+DD-13570,Dorothy Dickinson,Central,Consumer
+JO-15280,Jas O'Carroll,East,Consumer
+KH-16330,Katharine Harms,East,Corporate
+AH-10690,Anna Häberlin,South,Corporate
+RD-19585,Rob Dowd,South,Consumer
+KE-16420,Katrina Edelman,West,Corporate
+MZ-17515,Mary Zewe,West,Corporate
+PK-18910,Paul Knutson,West,Home Office
+KB-16585,Ken Black,South,Corporate
+GM-14695,Greg Maxwell,South,Corporate
+RD-19900,Ruben Dartt,Central,Consumer
+RP-19855,Roy Phan,South,Corporate
+TH-21550,Tracy Hopkins,East,Home Office
+JG-15805,John Grady,Central,Corporate
+AY-10555,Andy Yotov,West,Corporate
+SC-20260,Scott Cohen,West,Corporate
+FH-14275,Frank Hawley,West,Corporate
+GP-14740,Guy Phonely,East,Corporate
+PJ-19015,Pauline Johnson,South,Consumer
+RS-19765,Roland Schwarz,South,Corporate
+VM-21685,Valerie Mitchum,South,Home Office
+RA-19885,Ruben Ausman,South,Corporate
+JS-15880,John Stevenson,East,Consumer
+JM-15655,Jim Mitchum,West,Corporate
+PC-19000,Pauline Chand,West,Home Office
+SE-20110,Sanjit Engle,West,Consumer
+JK-15370,Jay Kimmel,South,Consumer
+MM-18055,Michelle Moray,West,Consumer
+GM-14455,Gary Mitchum,Central,Home Office
+KN-16450,Kean Nguyen,West,Corporate
+EH-13765,Edward Hooks,West,Corporate
+SV-20785,Stewart Visinsky,Central,Consumer
+BF-11170,Ben Ferrer,East,Home Office
+PS-18970,Paul Stevenson,West,Home Office
+SP-20650,Stephanie Phelps,South,Corporate
+JL-15835,John Lee,West,Consumer
+AG-10390,Allen Goldenen,South,Consumer
+BP-11230,Benjamin Patterson,West,Consumer
+AA-10375,Allen Armold,West,Consumer
+DB-13555,Dorothy Badders,South,Corporate
+AH-10030,Aaron Hawkins,East,Corporate
+LB-16795,Laurel Beltran,East,Home Office
+TS-21160,Theresa Swint,East,Corporate
+BT-11305,Beth Thompson,West,Home Office
+DA-13450,Dianna Arnett,Central,Home Office
+LC-16885,Lena Creighton,South,Consumer
+AG-10300,Aleksandra Gannaway,West,Corporate
+MH-17290,Marc Harrigan,West,Home Office
+MY-18295,Muhammed Yedwab,East,Corporate
+GB-14530,George Bell,East,Corporate
+DS-13180,David Smith,East,Corporate
+AI-10855,Arianne Irving,West,Consumer
+LA-16780,Laura Armstrong,South,Corporate
+HG-14845,Harry Greene,South,Consumer
+LL-16840,Lauren Leatherbury,East,Consumer
+KH-16360,Katherine Hughes,East,Consumer
+JM-16195,Justin MacKendrick,South,Consumer
+AR-10510,Andrew Roberts,East,Consumer
+CS-11860,Cari Schnelling,South,Consumer
+NC-18415,Nathan Cano,East,Consumer
+JS-15940,Joni Sundaresam,Central,Home Office
+AA-10480,Andrew Allen,East,Consumer
+BS-11365,Bill Shonely,West,Corporate
+PM-18940,Paul MacIntyre,Central,Consumer
+EB-13870,Emily Burns,Central,Consumer
+PF-19120,Peter Fuller,South,Consumer
+GD-14590,Giulietta Dortch,South,Corporate
+SN-20710,Steve Nguyen,West,Home Office
+HP-14815,Harold Pawlan,West,Home Office
+CT-11995,Carol Triggs,East,Consumer
+SB-20290,Sean Braxton,South,Corporate
+PG-18820,Patrick Gardner,West,Consumer
+AF-10885,Art Foster,East,Consumer
+GM-14680,Greg Matthias,West,Consumer
+VW-21775,Victoria Wilson,Central,Corporate
+PG-18895,Paul Gonzalez,Central,Consumer
+BG-11695,Brooke Gillingham,East,Corporate
+HD-14785,Harold Dahlen,Central,Home Office
+RM-19375,Raymond Messe,Central,Consumer
+EH-14005,Erica Hernandez,South,Home Office
+AG-10270,Alejandro Grove,West,Consumer
+NP-18325,Naresj Patel,West,Consumer
+AJ-10795,Anthony Johnson,South,Corporate
+PW-19030,Pauline Webber,West,Corporate
+CC-12475,Cindy Chapman,West,Consumer
+PA-19060,Pete Armstrong,Central,Home Office
+TT-21070,Ted Trevino,East,Consumer
+GA-14515,George Ashbrook,Central,Consumer
+BS-11755,Bruce Stewart,East,Consumer
+JH-15820,John Huston,Central,Consumer
+TD-20995,Tamara Dahlen,South,Consumer
+RF-19345,Randy Ferguson,East,Corporate
+MC-17590,Matt Collister,Central,Corporate
+CC-12430,Chuck Clark,West,Home Office
+FG-14260,Frank Gastineau,East,Home Office
+BT-11530,Bradley Talbott,West,Home Office
+MW-18235,Mitch Willingham,South,Corporate
+EH-14185,Evan Henry,South,Consumer
+GT-14710,Greg Tran,East,Consumer
+RP-19390,Resi Pölking,East,Consumer
+JL-15235,Janet Lee,Central,Consumer
+BW-11065,Barry Weirich,East,Consumer
+HF-14995,Herbert Flentye,West,Consumer
+Dp-13240,Dean percer,West,Home Office
+MH-17785,Maya Herman,West,Corporate
+LE-16810,Laurel Elliston,Central,Consumer
+MM-17260,Magdelene Morse,West,Consumer
+PJ-18835,Patrick Jones,West,Corporate
+SS-20410,Shahid Shariari,Central,Consumer
+LW-16825,Laurel Workman,East,Corporate
+JG-15160,James Galang,East,Consumer
+EB-13840,Ellis Ballard,South,Corporate
+MC-17425,Mark Cousins,Central,Corporate
+JK-15625,Jim Karlsson,South,Consumer
+DW-13480,Dianna Wilson,Central,Home Office
+LT-17110,Liz Thompson,South,Consumer
+CR-12625,Corey Roper,East,Home Office
+RE-19450,Richard Eichhorn,Central,Consumer
+SC-20725,Steven Cartwright,West,Consumer
+RB-19795,Ross Baird,Central,Home Office
+BT-11440,Bobby Trafton,East,Consumer
+GT-14635,Grant Thornton,East,Corporate
+BM-11785,Bryan Mills,East,Consumer
+SB-20170,Sarah Bern,Central,Consumer
+VT-21700,Valerie Takahito,Central,Home Office
+NR-18550,Nick Radford,Central,Consumer
+BP-11095,Bart Pistole,Central,Corporate
+CS-11950,Carlos Soltero,West,Consumer
+RD-19480,Rick Duston,East,Consumer
+BH-11710,Brosina Hoffman,West,Consumer
+FO-14305,Frank Olsen,South,Consumer
+CW-11905,Carl Weiss,Central,Home Office
+CM-12445,Chuck Magee,West,Consumer
+HK-14890,Heather Kirkland,Central,Corporate
+SR-20425,Sharelle Roach,Central,Home Office
+KL-16555,Kelly Lampkin,Central,Corporate
+PS-18760,Pamela Stobb,Central,Consumer
+SC-20575,Sonia Cooley,Central,Consumer
+GH-14425,Gary Hwang,West,Consumer
+JF-15415,Jennifer Ferguson,Central,Consumer
+DB-13660,Duane Benoit,East,Consumer
+MC-18100,Mick Crebagga,West,Consumer
+NC-19470,Neil Cohen,East,Home Office
+Co-12640,Corey-Lock,Central,Consumer
+NW-18400,Natalie Webber,East,Consumer
+TB-21280,Toby Braunhardt,East,Consumer
+AA-10645,Anna Andreadi,East,Consumer
+DV-13465,Dianna Vittorini,Central,Consumer
+JE-15745,Joel Eaton,West,Consumer
+DL-13330,Denise Leinenbach,South,Consumer
+BS-11665,Brian Stugart,East,Consumer
+LP-17080,Liz Pelletier,West,Consumer
+NS-18640,Noel Staavos,West,Corporate
+GK-14620,Grace Kelly,West,Corporate
+LM-17065,Liz MacKendrick,South,Consumer
+CA-12775,Cynthia Arntzen,East,Consumer
+RW-19630,Rob Williams,Central,Corporate
+DL-12865,Dan Lawera,East,Consumer
+AR-10825,Anthony Rawles,West,Corporate
+RA-19915,Russell Applegate,Central,Consumer
+HA-14905,Helen Abelman,East,Consumer
+MS-17980,Michael Stewart,Central,Corporate
+BD-11620,Brian DeCherney,South,Consumer
+EH-13945,Eric Hoffmann,East,Consumer
+MS-17770,Maxwell Schwartz,South,Consumer
+DM-13525,Don Miller,South,Corporate
+DP-13390,Dennis Pardue,West,Home Office
+MC-17845,Michael Chen,South,Consumer
+DC-12850,Dan Campbell,Central,Consumer
+BC-11125,Becky Castell,West,Home Office
+EP-13915,Emily Phan,East,Consumer
+MH-18025,Michelle Huthwaite,East,Consumer
+EB-13705,Ed Braxton,West,Corporate
+DS-13030,Darrin Sayre,West,Home Office
+GH-14410,Gary Hansen,West,Home Office
+BM-11650,Brian Moss,Central,Corporate
+MH-17455,Mark Hamilton,East,Consumer
+JK-15205,Jamie Kunitz,East,Consumer
+PV-18985,Paul Van Hugh,Central,Home Office
+AC-10420,Alyssa Crouse,West,Corporate
+ME-17725,Max Engle,Central,Consumer
+SS-20515,Shirley Schmidt,East,Home Office
+BF-10975,Barbara Fisher,East,Corporate
+AW-10930,Arthur Wiediger,Central,Home Office
+PB-19150,Philip Brown,West,Consumer
+AH-10120,Adrian Hane,West,Home Office
+JL-15130,Jack Lebron,East,Consumer
+CA-12310,Christine Abelman,East,Corporate
+EM-14140,Eugene Moren,West,Home Office
+KM-16375,Katherine Murray,Central,Home Office
+CC-12145,Charles Crestani,West,Consumer
+SW-20245,Scot Wooten,East,Consumer
+RD-19720,Roger Demir,West,Consumer
+ME-18010,Michelle Ellison,West,Corporate
+HM-14860,Harry Marie,Central,Corporate
+EM-14065,Erin Mull,East,Consumer
+AB-10255,Alejandro Ballentine,West,Home Office
+JL-15850,John Lucas,Central,Consumer
+AG-10900,Arthur Gainer,West,Consumer
+NC-18535,Nick Crebassa,West,Corporate
+KL-16645,Ken Lonsdale,West,Consumer
+SG-20470,Sheri Gordon,South,Consumer
+LF-17185,Luke Foster,Central,Consumer
+CL-11890,Carl Ludwig,Central,Consumer
+AS-10045,Aaron Smayling,East,Corporate
+BB-10990,Barry Blumstein,West,Corporate
+TS-21430,Tom Stivers,West,Corporate
+IL-15100,Ivan Liston,West,Consumer
+AS-10630,Ann Steele,East,Home Office
+NZ-18565,Nick Zandusky,Central,Home Office
+BK-11260,Berenike Kampe,East,Consumer
+VD-21670,Valerie Dominguez,West,Consumer
+RS-19420,Ricardo Sperren,East,Corporate
+CS-12130,Chad Sievert,West,Consumer
+GZ-14470,Gary Zandusky,Central,Consumer
+SS-20590,Sonia Sunley,West,Consumer
+RF-19735,Roland Fjeld,South,Consumer
+TB-21625,Trudy Brown,East,Consumer
+VG-21790,Vivek Gonzalez,South,Consumer
+MB-17305,Maria Bertelson,West,Consumer
+LR-16915,Lena Radford,West,Consumer
+MA-17560,Matt Abelman,Central,Home Office
+DB-13405,Denny Blanton,East,Consumer
+JH-15985,Joseph Holt,West,Consumer
+ED-13885,Emily Ducich,West,Home Office
+GM-14500,Gene McClure,West,Consumer
+AG-10525,Andy Gerbode,South,Corporate
+MG-17650,Matthew Grinstein,West,Home Office
+BW-11200,Ben Wallace,West,Consumer
+DH-13675,Duane Huffman,South,Home Office
+CS-12175,Charles Sheldon,East,Corporate
+CS-12355,Christine Sundaresam,South,Consumer
+KH-16510,Keith Herrera,Central,Consumer
+TS-21610,Troy Staebel,East,Consumer
+DJ-13510,Don Jones,South,Corporate
+LH-16900,Lena Hernandez,South,Consumer
+JB-15400,Jennifer Braxton,East,Corporate
+DO-13645,Doug O'Connell,East,Consumer
+CR-12730,Craig Reiter,Central,Consumer
+DE-13255,Deanra Eno,East,Home Office
+JP-15520,Jeremy Pistek,South,Consumer
+AP-10915,Arthur Prichep,West,Consumer
+RB-19645,Robert Barroso,West,Corporate
+RH-19495,Rick Hansen,East,Consumer
+JP-15460,Jennifer Patt,East,Corporate
+DW-13585,Dorothy Wardle,South,Corporate
+JM-15265,Janet Molinari,West,Corporate
+JE-15715,Joe Elijah,Central,Consumer
+RC-19960,Ryan Crowe,East,Consumer
+MW-18220,Mitch Webber,West,Consumer
+KB-16315,Karl Braun,East,Consumer
+PP-18955,Paul Prost,East,Home Office
+FM-14290,Frank Merwin,West,Home Office
+CC-12610,Corey Catlett,South,Corporate
+ZD-21925,Zuschuss Donatelli,West,Consumer
+RA-19945,Ryan Akin,South,Consumer
+HH-15010,Hilary Holden,West,Corporate
+AT-10735,Annie Thurman,East,Consumer
+SJ-20500,Shirley Jackson,West,Consumer
+LT-16765,Larry Tron,West,Consumer
+KD-16345,Katherine Ducich,East,Consumer
+MR-17545,Mathew Reese,Central,Home Office
+PR-18880,Patrick Ryan,South,Consumer
+NP-18700,Nora Preis,East,Consumer
+VP-21760,Victoria Pisteka,West,Corporate
+SZ-20035,Sam Zeldin,Central,Home Office
+LR-17035,Lisa Ryan,West,Corporate
+DK-13375,Dennis Kane,East,Consumer
+MC-17275,Marc Crier,West,Consumer
+BM-11140,Becky Martin,Central,Consumer
+KT-16465,Kean Takahito,Central,Consumer
+SP-20620,Stefania Perrino,East,Corporate
+LH-17020,Lisa Hazard,Central,Consumer
+KC-16255,Karen Carlisle,South,Corporate
+RR-19525,Rick Reed,East,Corporate
+LC-17140,Logan Currie,East,Consumer
+MS-17365,Maribeth Schnelling,Central,Consumer
+CC-12220,Chris Cortes,Central,Consumer
+DL-12925,Daniel Lacy,South,Consumer
+SF-20065,Sandra Flanagan,East,Consumer
+AR-10345,Alex Russell,East,Corporate
+LW-17125,Liz Willingham,West,Consumer
+LW-17215,Luke Weiss,East,Consumer
+TA-21385,Tom Ashbrook,Central,Home Office
+BN-11470,Brad Norvell,South,Corporate
+PT-19090,Pete Takahito,Central,Consumer
+EA-14035,Erin Ashbrook,South,Corporate
+JM-15535,Jessica Myrick,East,Consumer
+ON-18715,Odella Nelson,West,Corporate
+JC-15775,John Castell,South,Consumer
+DM-13015,Darrin Martin,East,Consumer
+AJ-10960,Astrea Jones,East,Consumer
+MF-18250,Monica Federle,East,Corporate
+JA-15970,Joseph Airdo,West,Consumer
+AG-10765,Anthony Garverick,East,Home Office
+JK-15640,Jim Kriz,West,Home Office
+FA-14230,Frank Atkinson,West,Corporate
+MC-18130,Mike Caudle,West,Corporate
+DN-13690,Duane Noonan,East,Consumer
+SB-20185,Sarah Brown,Central,Consumer
+PF-19165,Philip Fox,Central,Consumer
+MA-17995,Michelle Arnett,West,Home Office
+ES-14020,Erica Smith,West,Consumer
+HG-14965,Henry Goldwyn,West,Corporate
+SL-20155,Sara Luxemburg,East,Home Office
+LH-16750,Larry Hughes,East,Consumer
+JG-15115,Jack Garza,West,Consumer
+AS-10090,Adam Shillingsburg,East,Consumer
+VG-21805,Vivek Grady,Central,Corporate
+TT-21220,Thomas Thornton,East,Consumer
+JP-16135,Julie Prescott,East,Home Office
+TH-21115,Thea Hudgings,East,Corporate
+JD-16060,Julia Dunbar,West,Consumer
+MT-18070,Michelle Tran,Central,Home Office
+BF-11005,Barry Franz,West,Home Office
+KF-16285,Karen Ferguson,West,Home Office
+NB-18580,Nicole Brennan,East,Corporate
+CS-12400,Christopher Schild,West,Home Office
+TH-21100,Thea Hendricks,West,Consumer
+KD-16495,Keith Dawkins,South,Corporate
+GZ-14545,George Zrebassa,East,Corporate
+LD-17005,Lisa DeCherney,East,Consumer
+SM-20950,Suzanne McNair,East,Corporate
+EB-14170,Evan Bailliet,West,Consumer
+KW-16570,Kelly Williams,South,Consumer
+DM-12955,Dario Medina,East,Corporate
+DB-13615,Doug Bickford,West,Consumer
+ES-14080,Erin Smith,West,Corporate
+AR-10405,Allen Rosenblatt,West,Corporate
+BP-11290,Beth Paige,Central,Consumer
+RD-19930,Russell D'Ascenzo,Central,Consumer
+DO-13435,Denny Ordway,East,Consumer
+DF-13135,David Flashing,West,Consumer
+JD-16015,Joy Daniels,West,Consumer
+BD-11635,Brian Derr,East,Consumer
+GG-14650,Greg Guthrie,West,Corporate
+AM-10360,Alice McCarthy,Central,Corporate
+TN-21040,Tanja Norvell,West,Home Office
+FC-14335,Fred Chung,West,Corporate
+HA-14920,Helen Andreada,West,Consumer
+JF-15565,Jill Fjeld,East,Consumer
+BP-11050,Barry Pond,Central,Corporate
+ZC-21910,Zuschuss Carroll,West,Consumer
+SP-20545,Sibella Parks,East,Corporate
+TC-21295,Toby Carlisle,East,Consumer
+HG-15025,Hunter Glantz,Central,Consumer
+JE-15610,Jim Epp,East,Corporate
+AC-10660,Anna Chung,East,Consumer
+LS-17245,Lynn Smith,West,Consumer
+TB-21520,Tracy Blumstein,Central,Consumer
+AS-10225,Alan Schoenberger,South,Corporate
+LS-17200,Luke Schmidt,South,Corporate
+IG-15085,Ivan Gibson,West,Consumer
+RP-19270,Rachel Payne,West,Corporate
+JF-15490,Jeremy Farry,West,Consumer
+EH-14125,Eugene Hildebrand,West,Home Office
+MP-17965,Michael Paige,East,Corporate
+FH-14365,Fred Hopkins,South,Corporate
+LS-16975,Lindsay Shagiari,Central,Home Office
+SF-20965,Sylvia Foulston,West,Corporate
+MG-17680,Maureen Gastineau,East,Home Office
+DB-12910,Daniel Byrd,South,Home Office
+AH-10585,Angele Hood,West,Consumer
+RD-19810,Ross DeVincentis,South,Home Office
+TS-21370,Todd Sumrall,West,Corporate
+BT-11395,Bill Tyler,Central,Corporate
+NC-18625,Noah Childs,Central,Corporate
+AM-10705,Anne McFarland,East,Consumer
+AC-10450,Amy Cox,West,Consumer
+NL-18310,Nancy Lomonaco,West,Home Office
+DG-13300,Deirdre Greer,East,Corporate
+KH-16630,Ken Heidel,South,Corporate
+PL-18925,Paul Lucas,West,Home Office
+SH-20395,Shahid Hopkins,West,Consumer
+SW-20755,Steven Ward,West,Corporate
+JK-16120,Julie Kriz,South,Home Office
+PO-18850,Patrick O'Brill,Central,Consumer
+TC-21535,Tracy Collins,West,Home Office
+DM-13345,Denise Monton,East,Corporate
+MS-17530,MaryBeth Skach,West,Consumer
+WB-21850,William Brown,West,Consumer
+TH-21235,Tiffany House,West,Corporate
+BG-11035,Barry Gonzalez,South,Consumer
+MD-17350,Maribeth Dona,East,Consumer
+TC-20980,Tamara Chand,Central,Corporate
+BF-11215,Benjamin Farhat,East,Home Office
+TZ-21580,Tracy Zic,West,Consumer
+KD-16270,Karen Daniels,Central,Consumer
+PK-19075,Pete Kriz,Central,Consumer
+DB-12970,Darren Budd,Central,Corporate
+RF-19840,Roy Französisch,Central,Consumer
+RM-19675,Robert Marley,East,Home Office
+JL-15505,Jeremy Lonsdale,Central,Consumer
+ML-17410,Maris LaWare,East,Consumer
+CM-11815,Candace McMahon,Central,Corporate
+JF-15190,Jamie Frazer,South,Consumer
+PB-19105,Peter Bühler,Central,Consumer
+JD-16150,Justin Deggeller,West,Corporate
+AB-10165,Alan Barnes,Central,Consumer
+AH-10075,Adam Hart,West,Corporate
+RH-19510,Rick Huthwaite,Central,Home Office
+RB-19330,Randy Bradley,East,Consumer
+YC-21895,Yoseph Carroll,East,Corporate
+JK-15730,Joe Kamberova,Central,Consumer
+MK-17905,Michael Kennedy,Central,Corporate
+PW-19240,Pierre Wener,West,Consumer
+AB-10600,Ann Blume,Central,Corporate
+JC-16105,Julie Creighton,Central,Corporate
+GR-14560,Georgia Rosenberg,East,Corporate
+DB-13360,Dennis Bolton,West,Home Office
+AD-10180,Alan Dominguez,East,Home Office
+JM-15865,John Murray,East,Consumer
+DH-13075,Dave Hallsten,South,Corporate
+JK-15325,Jason Klamczynski,Central,Corporate
+SC-20680,Steve Carroll,West,Home Office
+TC-21475,Tony Chapman,Central,Home Office
+SP-20920,Susan Pistek,West,Consumer
+SS-20140,Saphhira Shifley,Central,Corporate
+SM-20005,Sally Matthias,West,Consumer
+PB-19210,Phillip Breyer,East,Corporate
+NG-18355,Nat Gilpin,Central,Corporate
+NG-18430,Nathan Gelder,East,Consumer
+AT-10435,Alyssa Tate,East,Home Office
+HR-14830,Harold Ryan,West,Corporate
+DK-12985,Darren Koutras,Central,Consumer
+JP-11135,James Peterman,East,Corporate
+AR-10540,Andy Reiter,East,Consumer
+BF-11080,Bart Folk,South,Consumer
+MO-17500,Mary O'Rourke,East,Consumer
+MC-17635,Matthew Clasen,Central,Corporate
+BT-11680,Brian Thompson,Central,Consumer
+BS-11380,Bill Stewart,Central,Corporate
+AH-10210,Alan Hwang,West,Consumer
+TR-21325,Toby Ritter,West,Consumer
+DP-13165,David Philippe,East,Consumer
+MD-17860,Michael Dominguez,Central,Corporate
+MC-17575,Matt Collins,Central,Consumer
+EM-13825,Elizabeth Moffitt,South,Corporate
+KN-16390,Katherine Nockton,East,Corporate
+MK-19560,Michael Knudson,East,Corporate
+CP-12085,Cathy Prescott,East,Corporate
+JB-15925,Joni Blumstein,West,Consumer
+RL-19615,Rob Lucas,West,Consumer
+NB-18655,Nona Balk,East,Corporate
+RC-19825,Roy Collins,South,Consumer
+DK-13150,David Kendrick,Central,Corporate
+FP-14320,Frank Preis,West,Consumer
+DJ-13420,Denny Joy,West,Corporate
+TB-21250,Tim Brockman,West,Consumer
+TB-21175,Thomas Boland,Central,Corporate
+SH-19975,Sally Hughsby,West,Corporate
+LH-17155,Logan Haushalter,West,Consumer
+CY-12745,Craig Yedwab,Central,Corporate
+KC-16675,Kimberly Carter,South,Corporate
+RA-19285,Ralph Arnett,Central,Consumer
+SS-20875,Sung Shariari,East,Consumer
+CS-11845,Cari Sayre,Central,Corporate
+SP-20860,Sung Pak,Central,Corporate
+SH-20635,Stefanie Holloman,West,Corporate
+CC-12100,Chad Cunningham,West,Home Office
+SC-20305,Sean Christensen,Central,Consumer
+SC-20695,Steve Chapman,Central,Corporate
+EC-14050,Erin Creighton,East,Consumer
+IM-15070,Irene Maddox,South,Consumer
+MK-18160,Mike Kennedy,South,Consumer
+TS-21505,Tony Sayre,South,Consumer
+PS-19045,Penelope Sewall,South,Home Office
+AB-10105,Adrian Barton,Central,Consumer
+KM-16660,Khloe Miller,West,Consumer
+TW-21025,Tamara Willingham,East,Home Office
+CC-12670,Craig Carreira,South,Consumer
+SF-20200,Sarah Foster,Central,Consumer
+CK-12595,Clytie Kelty,West,Consumer
+MG-17695,Maureen Gnade,East,Consumer
+TB-21190,Thomas Brumley,East,Home Office
+MG-17890,Michael Granlund,Central,Home Office
+RE-19405,Ricardo Emerson,East,Consumer
+DC-13285,Debra Catini,Central,Consumer
+BG-18435,Bruce Galang,East,Consumer
+KB-16600,Ken Brennan,Central,Corporate
+MF-17665,Maureen Fritzler,West,Corporate
+HO-15230,Harry Olson,East,Consumer
+PC-18745,Pamela Coakley,East,Corporate
+JL-15175,James Lanier,West,Home Office
+CB-12535,Claudia Bergmann,East,Corporate
+AH-10465,Amy Hunt,Central,Consumer
+AG-10495,Andrew Gjertsen,South,Corporate
+CS-12490,Cindy Schnelling,East,Corporate
+YS-21880,Yana Sorensen,East,Corporate
+KS-16300,Karen Seio,South,Corporate
+CR-12820,Cyra Reiten,South,Home Office
+RW-19540,Rick Wilson,West,Corporate
+TS-21655,Trudy Schmidt,Central,Consumer
+LO-17170,Lori Olson,South,Corporate
+SJ-20215,Sarah Jordon,West,Consumer
+GT-14755,Guy Thornton,West,Consumer
+LC-16960,Lindsay Castell,East,Home Office
+NP-18670,Nora Paige,West,Consumer
+TP-21565,Tracy Poddar,Central,Corporate
+DK-13090,Dave Kipp,West,Consumer
+AH-10195,Alan Haines,East,Corporate
+JJ-15445,Jennifer Jackson,Central,Consumer
+DK-12895,Dana Kaydos,Central,Consumer
+TG-21310,Toby Gnade,South,Consumer
+EB-13750,Edward Becker,South,Corporate
+JE-15475,Jeremy Ellison,West,Consumer
+CM-12385,Christopher Martinez,South,Consumer
+CM-12655,Corinna Mitchell,Central,Home Office
+JO-15550,Jesus Ocampo,West,Home Office
+BW-11110,Bart Watters,Central,Corporate
+JW-16075,Julia West,South,Consumer
+FW-14395,Fred Wasserman,South,Corporate
+DB-13210,Dean Braden,Central,Consumer
+BP-11185,Ben Peterman,South,Corporate
+BV-11245,Benjamin Venier,South,Corporate
+CM-12115,Chad McGuire,East,Consumer
+MO-17950,Michael Oakman,Central,Consumer
+JD-15790,John Dryer,West,Consumer
+RD-19660,Robert Dilbeck,West,Home Office
+EB-14110,Eugene Barchas,West,Consumer
+HJ-14875,Heather Jas,West,Home Office
+AW-10840,Anthony Witt,West,Consumer
+TP-21130,Theone Pippenger,West,Consumer
+OT-18730,Olvera Toch,Central,Consumer
+JK-16090,Juliana Krohn,South,Consumer
+LS-16945,Linda Southworth,West,Corporate
+DB-13120,David Bremer,South,Corporate
+JB-16045,Julia Barnett,West,Home Office
+LC-16870,Lena Cacioppo,West,Consumer
+SV-20815,Stuart Van,Central,Corporate
+AG-10675,Anna Gayman,Central,Consumer
+RO-19780,Rose O'Brian,West,Consumer
+JH-16180,Justin Hirsh,West,Consumer
+NK-18490,Neil Knudson,West,Home Office
+EN-13780,Edward Nazzal,East,Consumer
+BD-11560,Brendan Dodson,South,Home Office
+BD-11320,Bill Donatelli,Central,Consumer
+ML-18265,Muhammed Lee,South,Consumer
+CG-12040,Catherine Glotzbach,West,Home Office
+BP-11155,Becky Pak,West,Consumer
+BB-11545,Brenda Bowman,Central,Corporate
+EM-13810,Eleni McCrary,West,Corporate
+MJ-17740,Max Jones,South,Consumer
+GB-14575,Giulietta Baptist,East,Consumer
+JH-15910,Jonathan Howell,South,Consumer
+FC-14245,Frank Carlisle,East,Home Office
+SN-20560,Skye Norling,West,Home Office
+SC-20770,Stewart Carmichael,West,Corporate
+SW-20455,Shaun Weien,East,Consumer
+CH-12070,Cathy Hwang,East,Home Office
+RH-19600,Rob Haberlin,Central,Consumer
+BD-11725,Bruce Degenhardt,South,Consumer
+VP-21730,Victor Preis,Central,Home Office
+KM-16225,Kalyca Meade,East,Corporate
+FM-14380,Fred McMath,Central,Consumer
+VB-21745,Victoria Brennan,Central,Corporate
+TS-21085,Thais Sissman,West,Consumer
+RK-19300,Ralph Kennedy,Central,Consumer
+BE-11455,Brad Eason,East,Home Office
+PN-18775,Parhena Norris,West,Home Office
+EM-14095,Eudokia Martin,South,Corporate
+PO-19180,Philisse Overcash,East,Home Office
+TT-21265,Tim Taslimi,West,Corporate
+JW-15955,Joni Wasserman,East,Consumer
+SC-20440,Shaun Chance,East,Corporate
+RB-19705,Roger Barcio,East,Home Office
+DP-13105,Dave Poirier,East,Corporate
+FH-14350,Fred Harton,South,Consumer
+KW-16435,Katrina Willman,South,Consumer
+CA-12055,Cathy Armstrong,Central,Home Office
+NM-18520,Neoma Murray,West,Consumer
+BO-11425,Bobby Odegard,East,Consumer
+KD-16615,Ken Dana,West,Corporate
+BM-11575,Brendan Murry,East,Corporate
+AC-10615,Ann Chong,East,Corporate
+MO-17800,Meg O'Connel,West,Home Office
+AB-10060,Adam Bellavance,West,Home Office
+CM-12190,Charlotte Melton,West,Consumer
+JR-16210,Justin Ritter,South,Corporate
+SJ-20125,Sanjit Jacobs,South,Home Office
+CM-11935,Carlos Meador,West,Consumer
+DR-12880,Dan Reichenbach,East,Corporate
+BS-11800,Bryan Spruell,West,Home Office
+HW-14935,Helen Wasserman,Central,Corporate
+EM-13960,Eric Murdock,Central,Consumer
+HM-14980,Henry MacAllister,West,Consumer
+JJ-15760,Joel Jenkins,South,Home Office
+GH-14485,Gene Hale,Central,Corporate
+SO-20335,Sean O'Donnell,South,Consumer
+CG-12520,Claire Gute,Central,Consumer
+JF-15355,Jay Fein,West,Consumer
+MY-17380,Maribeth Yedwab,West,Corporate
+SG-20080,Sandra Glassco,West,Consumer
+EG-13900,Emily Grady,South,Consumer
+KC-16540,Kelly Collister,West,Consumer
+CB-12415,Christy Brittain,East,Consumer
+MT-17815,Meg Tillman,West,Consumer
+MZ-17335,Maria Zettner,West,Home Office
+GH-14665,Greg Hansen,Central,Consumer
+KB-16405,Katrina Bavinger,West,Home Office
+PB-18805,Patrick Bzostek,West,Home Office
+TP-21415,Tom Prescott,East,Consumer
+RH-19555,Ritsa Hightower,South,Consumer
+MH-17620,Matt Hagelstein,West,Corporate
+SU-20665,Stephanie Ulpright,Central,Home Office
+AF-10870,Art Ferguson,West,Consumer
+TT-21460,Tonja Turnell,Central,Home Office
+SC-20800,Stuart Calhoun,Central,Consumer
+DJ-13630,Doug Jacobs,West,Consumer
+PM-19135,Peter McVee,East,Home Office
+EM-14200,Evan Minnotte,South,Home Office
+ER-13855,Elpida Rittenbach,West,Corporate
+JR-15670,Jim Radford,West,Consumer
+DL-13495,Dionis Lloyd,Central,Corporate
+BT-11485,Brad Thomas,East,Home Office
+BO-11350,Bill Overfelt,Central,Corporate
+EB-13975,Erica Bern,South,Corporate
+JB-16000,Joy Bell-,West,Consumer
+BE-11335,Bill Eplett,East,Home Office
+TB-21355,Todd Boyes,East,Corporate
+HE-14800,Harold Engle,Central,Corporate
+BE-11410,Bobby Elias,East,Consumer
+DW-13540,Don Weiss,Central,Consumer
+JG-15310,Jason Gross,Central,Corporate
+CJ-12010,Caroline Jumper,East,Consumer
+BD-11770,Bryan Davis,East,Consumer
+HZ-14950,Henia Zydlo,East,Consumer
+SV-20935,Susan Vittorini,East,Consumer
+JT-12540,Jill Trafton,East,Consumer
+JM-15250,Janet Martin,East,Consumer
+RB-19360,Raymond Buch,East,Consumer
+SW-20350,Sean Wendt,Central,Home Office
+JM-15580,Jill Matthias,East,Consumer
+CR-12580,Clay Rozendal,Central,Home Office
+EL-13735,Ed Ludwig,Central,Home Office
+CL-12700,Craig Leslie,West,Home Office
+RB-19570,Rob Beeghly,Central,Consumer
+CM-12235,Chris McAfee,South,Consumer
+SM-20905,Susan MacKendrick,East,Consumer
+LW-16990,Lindsay Williams,West,Corporate
+CV-12805,Cynthia Voltz,Central,Corporate
+AS-10285,Alejandro Savely,Central,Corporate
+CC-12370,Christopher Conant,East,Consumer
+RW-19690,Robert Waldorf,South,Consumer
+LP-17095,Liz Preis,East,Consumer
+SC-20230,Scot Coram,East,Corporate
+RS-19870,Roy Skaria,East,Home Office
+DV-13045,Darrin Van Huff,West,Corporate
+HO-15234,Harry Olson,East,Consumer
+HO-15233,Harry Olson,East,Consumer
+HO-15232,Harry Olson,East,Consumer
+HO-15231,Harry Olson,East,Consumer
+JS-15685,Jim Sink,East,Corporate
+TB-21055,Ted Butterfield,East,Consumer
+LD-16855,Lela Donovan,Central,Corporate
+PF-19225,Phillip Flathmann,South,Consumer
+AR-10570,Anemone Ratner,South,Consumer
+LB-16735,Larry Blacks,West,Consumer
+AG-10330,Alex Grayson,Central,Consumer
+ML-17755,Max Ludwig,South,Home Office
+AO-10810,Anthony O'Donnell,West,Corporate
+MH-18115,Mick Hernandez,Central,Home Office
+JS-13215,Jennifer Sheldon,East,Corporate
+CM-12160,Charles McCrossin,East,Consumer
+SC-20845,Sung Chung,Central,Consumer
+AS-10135,Adrian Shami,West,Home Office
+RR-19315,Ralph Ritter,West,Consumer
+NS-18505,Neola Schneider,Central,Consumer
+CD-11980,Carol Darley,West,Consumer
+SK-19990,Sally Knutson,East,Consumer
+JE-16165,Justin Ellison,Central,Corporate
+CJ-11875,Carl Jackson,East,Corporate
+RM-19750,Roland Murray,East,Consumer
+ML-18040,Michelle Lonsdale,Central,Corporate
+TM-21490,Tony Molinari,Central,Consumer
+MG-18205,Mitch Gastineau,South,Corporate
+CC-12550,Clay Cheatham,West,Consumer
+CS-12460,Chuck Sachs,South,Consumer
+JC-15385,Jenna Caffey,West,Consumer
+TC-21145,Theresa Coyne,East,Corporate
+PH-18790,Patricia Hirasaki,South,Home Office
+JR-15700,Jocasta Rupert,South,Consumer
+CD-12280,Christina DeMoss,East,Consumer
